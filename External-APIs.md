@@ -1,5 +1,5 @@
 # Player informations
-- [FIDE API](https://github.com/cassiofb-dev/fide-api)
+- [FIDE](https://github.com/cassiofb-dev/fide-api)
 - [Deutscher Schachbund](https://www.schachbund.de/api.html) in the future if they provide an API with [nuLiga](https://dsb-schach.liga.nu/cgi-bin/WebObjects/nuLigaSCHACHDE.woa/wa/home)
 # Game imports
 - [Lichess API](https://lichess.org/api) with [Java Client](https://github.com/tors42/chariot)
