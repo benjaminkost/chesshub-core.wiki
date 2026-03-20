@@ -9,4 +9,5 @@
 - Stockfish Engine -> because of cost request are in order 
   1. Lichess (https://lichess.org/api/cloud-eval?fen=[FEN])
   2. ChessDB (https://www.chessdb.cn/cdb.php?action=queryall&board=[FEN])
-  3. [RapidAPI](https://rapidapi.com/cinnamon17/api/chess-stockfish-16-api)
+  3. [Stockfish Online by Jacute Technologies](https://stockfish.online/)
+  4. [RapidAPI](https://rapidapi.com/cinnamon17/api/chess-stockfish-16-api)
